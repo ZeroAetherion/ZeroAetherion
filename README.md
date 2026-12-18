@@ -16,7 +16,8 @@ Most people call me **Zero**. I'm a systems and Rust developer, and I like build
 ### 🧪 Also building
 
 - **[Aetherion](https://github.com/ZeroAetherion/Aetherion)**: Popcorn, a 64-bit bare-metal Rust framekernel (UEFI / Limine, x86-64-v3)
-- **Sovereign OS**: a pure-Rust user space on top of Popcorn, still taking shape
+- **[Sovereign OS](https://github.com/ZeroAetherion/Sovereign-OS)**: a desktop operating system whose user space is written entirely in Rust, on the Aetherion framekernel
+- **[Sovereign Browser](https://github.com/ZeroAetherion/sovereign-browser)**: a zero-bloat Rust browser shell on Servo, made for Sovereign OS
 - **[Sovereign AI](https://github.com/ZeroAetherion/Sovereign-AI)**: a native Windows 11 AI system companion and multi-AI orchestrator (Rust + Tauri v2 + React)
 
 ### 🌐 Elsewhere
